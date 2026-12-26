@@ -1,0 +1,33 @@
+{
+ "n": 4522,
+ "name": "Analog Puzzles Chronicler",
+ "function": "analog puzzles chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#9ece6a",
+ "layout": "rail",
+ "port": 45220,
+ "defaults": [
+  32.0,
+  8.0,
+  3.0,
+  10.0
+ ],
+ "result": [
+  24.0,
+  2.4,
+  32.0,
+  25.0
+ ],
+ "inputs": [
+  "Memories to record (puzzle sessions)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M30 44 h22 a10 10 0 1 1 14 0 h24 v24 a10 10 0 1 0 0 14 v24 H66 a10 10 0 1 0 -14 0 H30 V82 a10 10 0 1 1 0 -14 Z\" fill=\"none\" stroke=\"#9ece6a\" stroke-width=\"6\" stroke-linejoin=\"round\"/></svg>"
+}
