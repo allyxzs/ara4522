@@ -1,0 +1,10 @@
+name: ara4522
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Analog Puzzles Chronicler — analog puzzles chronicler with timeline, milestones, notes and retrospective (ARA 4522, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4522:
+    main: src/main.cr
